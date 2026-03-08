@@ -1,0 +1,176 @@
+{
+  "community": {
+    "id": "714f85fc-daea-4243-87b8-167ae4d99fd8",
+    "name": "West Java Earthquake Readiness Circle",
+    "location": "West Java, Indonesia",
+    "disasterType": "earthquake",
+    "joinLink": "https://communityshield.local/join/west-java%2C-indonesia",
+    "statusBadge": "Action Needed"
+  },
+  "risk": {
+    "predictionScore": 0.777,
+    "newsConfidence": 0.79,
+    "combinedScore": 0.7835,
+    "status": "High Risk",
+    "recommendation": "Community Action Recommended",
+    "thresholds": {
+      "prediction": 0.75,
+      "news": 0.7
+    },
+    "modelSignal": true,
+    "newsSignal": true,
+    "synced": true,
+    "keyword": "earthquake west java",
+    "updatedAt": "2026-03-08T02:35:06.442Z"
+  },
+  "governance": {
+    "mode": "weighted",
+    "minimumContribution": 10,
+    "options": [
+      "equal",
+      "weighted",
+      "hybrid"
+    ],
+    "updatedAt": "2026-03-08T02:37:10.462Z"
+  },
+  "fund": {
+    "totalContributed": 10,
+    "available": 10
+  },
+  "members": [
+    {
+      "id": "5ef492bd-1692-463e-919f-f62b3d87d11d",
+      "name": "Sigma",
+      "joinedAt": "2026-03-08T02:35:29.178Z",
+      "totalContributed": 10,
+      "monthsPaid": 1,
+      "isActive": true,
+      "lastContributedAt": "2026-03-08T02:35:32.091Z"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "f242e4b4-4f84-401a-9c01-26ea6b0c4f10",
+      "memberId": "5ef492bd-1692-463e-919f-f62b3d87d11d",
+      "memberName": "Sigma",
+      "amount": 10,
+      "createdAt": "2026-03-08T02:35:32.091Z"
+    }
+  ],
+  "claims": [
+    {
+      "id": "eccb1ce1-695f-486b-be8f-db129aa61d87",
+      "memberName": "f",
+      "reason": "f",
+      "amount": 30,
+      "privateDetails": "f",
+      "status": "approved",
+      "reviewer": "admin",
+      "createdAt": "2026-03-08T02:44:00.021Z",
+      "reviewedAt": "2026-03-08T02:44:02.249Z",
+      "publicSummary": "f"
+    }
+  ],
+  "disbursements": [],
+  "news": [
+    {
+      "id": "78863cbe-12ce-4d88-9b2b-88a161250f66",
+      "source": "run_all.js",
+      "title": "earthquake risk scan for West Java, Indonesia",
+      "summary": "Fallback risk signal generated from local keyword rules.",
+      "confidence": 79,
+      "updatedAt": "2026-03-08T02:35:06.442Z"
+    },
+    {
+      "id": "d1b4a8ab-7376-4f27-8a3f-9def2f53f9e9",
+      "source": "CommunityShield",
+      "title": "Signals aligned",
+      "summary": "Prediction and news both indicate elevated risk.",
+      "confidence": 82,
+      "updatedAt": "2026-03-08T02:35:06.442Z"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "5911d9bc-806d-4b4f-8e0e-fec69245e2c1",
+      "time": "2026-03-08T02:44:02.249Z",
+      "event": "claim_approved",
+      "detail": "admin approved a claim for f."
+    },
+    {
+      "id": "62342b8e-d529-4282-85d1-8ab447112ad6",
+      "time": "2026-03-08T02:44:00.021Z",
+      "event": "claim_submitted",
+      "detail": "Private aid claim submitted by f."
+    },
+    {
+      "id": "95e82215-d668-49fa-9274-566600a60e52",
+      "time": "2026-03-08T02:35:32.091Z",
+      "event": "contribution",
+      "detail": "Sigma contributed SGD 10.00."
+    },
+    {
+      "id": "498e4c8b-991c-486d-a76e-cb36cb12260e",
+      "time": "2026-03-08T02:35:29.178Z",
+      "event": "member_joined",
+      "detail": "Sigma joined the response community."
+    },
+    {
+      "id": "a6104176-00e1-4ca4-8e6b-cb8dfbea9102",
+      "time": "2026-03-08T02:35:06.442Z",
+      "event": "community_triggered",
+      "detail": "Prediction and news agree on elevated earthquake risk for West Java, Indonesia."
+    }
+  ],
+  "audit": [
+    {
+      "id": "3daf31e7-052d-4526-8438-a1a9c63f3320",
+      "time": "2026-03-08T02:44:02.249Z",
+      "actor": "admin",
+      "action": "claim_approved",
+      "detail": "Claim eccb1ce1-695f-486b-be8f-db129aa61d87 approved."
+    },
+    {
+      "id": "8d97e5c0-53ee-4d46-96c5-0ba9c2850d30",
+      "time": "2026-03-08T02:44:00.021Z",
+      "actor": "f",
+      "action": "claim_submit",
+      "detail": "Submitted private aid claim."
+    },
+    {
+      "id": "85805476-cd4b-4c08-a184-86002429c94a",
+      "time": "2026-03-08T02:37:10.462Z",
+      "actor": "admin",
+      "action": "governance_update",
+      "detail": "Governance set to weighted, minimum SGD 10.00."
+    },
+    {
+      "id": "d97b50f0-e0e0-449b-9648-00351bd1cbbc",
+      "time": "2026-03-08T02:37:09.764Z",
+      "actor": "admin",
+      "action": "governance_update",
+      "detail": "Governance set to weighted, minimum SGD 10.00."
+    },
+    {
+      "id": "4c7a93b1-5cfd-4fd8-8d70-390c43caf487",
+      "time": "2026-03-08T02:35:32.091Z",
+      "actor": "Sigma",
+      "action": "contribute",
+      "detail": "Contributed SGD 10.00."
+    },
+    {
+      "id": "5619b4e7-fbe9-4a11-a360-c81f385c1b96",
+      "time": "2026-03-08T02:35:29.178Z",
+      "actor": "member",
+      "action": "join",
+      "detail": "Sigma joined community."
+    },
+    {
+      "id": "d436db1c-e2f0-4a24-9932-d94a4731d414",
+      "time": "2026-03-08T02:35:06.442Z",
+      "actor": "system",
+      "action": "risk_refresh",
+      "detail": "Risk refresh completed. Combined score 78.4%."
+    }
+  ]
+}

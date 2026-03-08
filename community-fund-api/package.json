@@ -1,0 +1,16 @@
+{
+  "name": "community-fund-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "start:balance": "node balance-backend.js"
+  },
+  "dependencies": {
+    "@interledger/open-payments": "^7.3.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.14.3"
+  }
+}

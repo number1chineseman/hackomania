@@ -1,0 +1,166 @@
+{
+  "currentCommunityId": "f0130744-ca7a-47b4-b699-d26fe4289d0a",
+  "communities": [
+    {
+      "id": "f0130744-ca7a-47b4-b699-d26fe4289d0a",
+      "createdAt": "2026-03-08T01:49:07.946Z",
+      "detectorKeyword": "earthquake coming in a month",
+      "detectorStatus": "confirmed",
+      "name": "West Java, Indonesia earthquake Preparedness Group",
+      "location": "West Java, Indonesia",
+      "disasterType": "earthquake",
+      "severity": "Moderate",
+      "confidenceScore": 79,
+      "minMonthlyContribution": 7,
+      "communityFundWalletAddress": "$ilp.interledger-test.dev/hack",
+      "joinLink": "http://localhost:4174/?community=f0130744-ca7a-47b4-b699-d26fe4289d0a",
+      "members": [
+        {
+          "userId": "64195022-598d-4460-a07c-4ed847089899",
+          "name": "killer21",
+          "email": "killer.master409@gmail.com",
+          "ilp": "$ilp.interledger-test.dev/c1b1df5f",
+          "joinedAt": "2026-03-08T01:49:07.945Z",
+          "lastContributionAt": "2026-03-07T23:58:34.222Z",
+          "totalContributed": 7,
+          "isActive": true
+        },
+        {
+          "userId": "e971d5b3-349b-4724-9ee7-6fc4e002aa96",
+          "name": "killer2",
+          "email": "killer.master500@gmail.com",
+          "ilp": "$ilp.interledger-test.dev/c1b1df5f",
+          "joinedAt": "2026-03-08T01:49:07.945Z",
+          "lastContributionAt": "2026-03-07T22:46:49.723Z",
+          "totalContributed": 7,
+          "isActive": true
+        },
+        {
+          "userId": "79fcf34e-68be-4825-bfcd-47dc9284d7ee",
+          "name": "killer1",
+          "email": "killer.master501@gmail.com",
+          "ilp": "$ilp.interledger-test.dev/c1b1df5f",
+          "joinedAt": "2026-03-08T01:49:07.945Z",
+          "lastContributionAt": "2026-03-07T22:43:37.158Z",
+          "totalContributed": 7,
+          "isActive": true
+        },
+        {
+          "userId": "c21e5b2c-5d4c-42bf-89a6-f63d6e34ed1d",
+          "name": "killer",
+          "email": "killer.master502@gmail.com",
+          "ilp": "fdfdsf",
+          "joinedAt": "2026-03-08T01:49:07.945Z",
+          "lastContributionAt": "2026-03-07T14:55:58.746Z",
+          "totalContributed": 7,
+          "isActive": true
+        },
+        {
+          "userId": "5e5f494b-fcd4-4a82-b0ef-4865619fb2d2",
+          "name": "Mysql Ready",
+          "email": "mysql@example.com",
+          "ilp": "$ilp.interledger-test.dev/mysql",
+          "joinedAt": "2026-03-08T01:49:07.945Z",
+          "lastContributionAt": "2026-03-07T14:56:03.507Z",
+          "totalContributed": 7,
+          "isActive": true
+        },
+        {
+          "userId": "2d06f251-11ff-4f04-9515-7a1f3d375859",
+          "name": "Test Save",
+          "email": "save@example.com",
+          "ilp": "$ilp.interledger-test.dev/test",
+          "joinedAt": "2026-03-08T01:49:07.945Z",
+          "lastContributionAt": "2026-03-07T14:56:10.665Z",
+          "totalContributed": 7,
+          "isActive": true
+        },
+        {
+          "memberKey": "demo@x.com|$ilp.interledger-test.dev/c1b1df5f",
+          "userId": null,
+          "name": "Demo User",
+          "email": "demo@x.com",
+          "ilp": "$ilp.interledger-test.dev/c1b1df5f",
+          "joinedAt": "2026-03-08T01:49:07.959Z",
+          "lastContributionAt": "2026-03-08T01:49:07.959Z",
+          "totalContributed": 7,
+          "isActive": true
+        }
+      ],
+      "news": [
+        {
+          "id": "f456fb6e-70e8-495e-a081-7dddcd7d259e",
+          "date": "2026-03-08",
+          "source": "Detector Summary",
+          "title": "Detector alert for West Java, Indonesia",
+          "summary": "Fallback detector used due to unavailable external agent runtime."
+        },
+        {
+          "id": "3ec18f55-72bb-4b5a-b8f3-64be9b0fb0c3",
+          "date": "2026-03-08",
+          "source": "CommunityShield Feed",
+          "title": "earthquake watch level: Moderate",
+          "summary": "Community created from keyword \"earthquake coming in a month\" to prepare households for next 30 days."
+        },
+        {
+          "id": "5d0e5906-665e-416e-8657-c197840b6297",
+          "date": "2026-03-08",
+          "source": "Preparedness Board",
+          "title": "Monthly contribution reminder",
+          "summary": "Members should contribute the minimum monthly amount to remain active in the group."
+        }
+      ],
+      "audit": [
+        {
+          "timestamp": "2026-03-08T01:49:07.959Z",
+          "actor": "Demo User",
+          "message": "Monthly contribution received: SGD 7.00."
+        },
+        {
+          "timestamp": "2026-03-08T01:49:07.946Z",
+          "actor": "detector",
+          "message": "Community auto-created from detector for \"earthquake coming in a month\" with score 79.0%."
+        }
+      ]
+    },
+    {
+      "id": "106781a2-b350-4acf-b3ac-1357ba930370",
+      "createdAt": "2026-03-08T01:48:48.793Z",
+      "detectorKeyword": "earthquake west java",
+      "detectorStatus": "confirmed",
+      "name": "West Java, Indonesia earthquake Preparedness Group",
+      "location": "West Java, Indonesia",
+      "disasterType": "earthquake",
+      "severity": "Severe",
+      "confidenceScore": 89,
+      "minMonthlyContribution": 5,
+      "communityFundWalletAddress": "$ilp.interledger-test.dev/hack",
+      "joinLink": "http://localhost:4174/?community=6d3cd3c2-daed-46ca-b90b-8b8c974bc345",
+      "members": [],
+      "news": [
+        {
+          "id": "2d4e7769-4f69-47ff-8d81-49394f8dc840",
+          "date": "2026-03-08",
+          "source": "Detector Summary",
+          "title": "Detector alert for West Java, Indonesia",
+          "summary": "Fallback detector used due to unavailable external agent runtime."
+        },
+        {
+          "id": "d2a2bfb1-789b-4a18-9d38-4c4dfe3aa985",
+          "date": "2026-03-08",
+          "source": "CommunityShield Feed",
+          "title": "earthquake watch level: Severe",
+          "summary": "Community created from keyword \"earthquake west java\" to prepare households for next 30 days."
+        },
+        {
+          "id": "45cddfca-814e-4821-9cd8-7bf7b8d8108c",
+          "date": "2026-03-08",
+          "source": "Preparedness Board",
+          "title": "Monthly contribution reminder",
+          "summary": "Members should contribute the minimum monthly amount to remain active in the group."
+        }
+      ],
+      "audit": []
+    }
+  ]
+}

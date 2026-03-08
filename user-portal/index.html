@@ -1,0 +1,201 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Relief Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Outfit:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="portal">
+      <section class="hero">
+        <p class="eyebrow">User Portal</p>
+        <h1>CommunityShield User</h1>
+        <p class="sub">Join community response, contribute monthly, and submit private aid claims.</p>
+        <div class="tab-row">
+          <button type="button" class="tab-btn active" data-tab="tab-contribution">Contribution</button>
+          <button type="button" class="tab-btn" data-tab="tab-community">My Community</button>
+        </div>
+      </section>
+
+      <section id="tab-contribution" class="tab-screen active">
+      <section class="hero">
+        <p class="eyebrow">User Portal</p>
+        <h1>Contribute to Community Fund</h1>
+        <p class="sub">Submit your details and send money from your Interledger account into the main community fund.</p>
+      </section>
+
+      <section class="hero hidden" id="confirmed-screen">
+        <p class="eyebrow">Payment Confirmed</p>
+        <h1>Contribution Received</h1>
+        <p class="sub" id="confirmed-message"></p>
+        <button type="button" class="btn" id="new-payment-btn">Make Another Contribution</button>
+      </section>
+
+      <section class="panel">
+        <form id="payment-form" class="form">
+          <p class="section-title">Identity</p>
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Ahmad Bin Salleh" required />
+
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="ahmad@email.com" required />
+
+          <label for="ilp">Your Interledger Address</label>
+          <input id="ilp" name="ilp" type="text" placeholder="g.wallet.community.ahmad" required />
+
+          <label for="communityWallet">Community Fund Wallet</label>
+          <input
+            id="communityWallet"
+            name="communityWallet"
+            type="text"
+            value="$ilp.interledger-test.dev/hack"
+            readonly
+          />
+
+          <p class="section-title">Household Information</p>
+          <label for="householdSize">Household Size</label>
+          <input id="householdSize" name="householdSize" type="number" min="1" placeholder="6" required />
+
+          <label for="dependents">Number of Dependents</label>
+          <input id="dependents" name="dependents" type="number" min="0" placeholder="3" required />
+
+          <label for="address">Address</label>
+          <input id="address" name="address" type="text" placeholder="12 Jalan Harmoni" required />
+
+          <div class="address-grid">
+            <div>
+              <label for="postalCode">Postal Code</label>
+              <input id="postalCode" name="postalCode" type="text" placeholder="15000" required />
+            </div>
+            <div>
+              <label for="city">City</label>
+              <input id="city" name="city" type="text" placeholder="Kota Bharu" required />
+            </div>
+          </div>
+
+          <div class="address-grid">
+            <div>
+              <label for="state">State</label>
+              <input id="state" name="state" type="text" placeholder="Kelantan" required />
+            </div>
+            <div>
+              <label for="country">Country</label>
+              <input id="country" name="country" type="text" placeholder="Malaysia" required />
+            </div>
+          </div>
+
+          <button type="submit" class="btn" id="send-btn">Send Contribution</button>
+        </form>
+
+        <div class="status" id="status-box">
+          <p class="status-title">Transfer Status</p>
+          <ul id="status-steps">
+            <li>Waiting for submission</li>
+            <li>Building ILP packet</li>
+            <li>Routing payment</li>
+            <li>Settlement confirmed</li>
+          </ul>
+          <div class="receipt hidden" id="receipt"></div>
+        </div>
+      </section>
+      </section>
+
+      <section id="tab-community" class="tab-screen">
+        <section class="panel">
+          <div class="form">
+            <p class="section-title">My Community</p>
+            <p><strong id="community-status">Monitoring</strong></p>
+            <p class="sub" id="community-risk">Monitor Situation</p>
+            <p class="sub"><span id="community-name">-</span> | <span id="community-location">-</span></p>
+            <p class="sub">Joined: <span id="community-members">0</span> | Active: <span id="community-active">0</span></p>
+            <p class="sub">Pool: <span id="community-fund">SGD 0.00</span></p>
+            <p class="sub">My Contribution: <span id="community-my-total">SGD 0.00</span></p>
+            <p class="sub">Membership: <span id="community-membership">Not Joined</span></p>
+            <p class="sub">Joined At: <span id="community-joined-at">-</span></p>
+            <p class="sub">Minimum Monthly: <span id="community-minimum">SGD 0.00</span></p>
+            <p class="sub">Join Link: <a id="community-join-link" href="#" target="_blank" rel="noreferrer">Open</a></p>
+          </div>
+
+          <div class="status">
+            <p class="section-title">Notifications</p>
+            <ul id="community-notifications"></ul>
+          </div>
+        </section>
+
+        <section class="panel">
+          <form id="community-join-form" class="form">
+            <p class="section-title">Join Community</p>
+            <label for="communityJoinName">Your Name</label>
+            <input id="communityJoinName" type="text" placeholder="Aina" required />
+            <button type="submit" class="btn">Join</button>
+          </form>
+
+          <form id="community-contribute-form" class="form">
+            <p class="section-title">Monthly Contribution</p>
+            <label for="communityMemberSelect">Member</label>
+            <select id="communityMemberSelect"></select>
+            <label for="communityAmount">Amount (SGD)</label>
+            <input id="communityAmount" type="number" min="1" step="0.01" value="10" required />
+            <button type="submit" class="btn">Contribute Monthly</button>
+          </form>
+
+          <div class="status">
+            <p class="section-title">Public Rules</p>
+            <ul id="community-rules"></ul>
+          </div>
+        </section>
+
+        <section class="panel">
+          <form id="community-claim-form" class="form">
+            <p class="section-title">Private Aid Claim</p>
+            <label for="claimMemberName">Name</label>
+            <input id="claimMemberName" type="text" placeholder="Aina" required />
+            <label for="claimReason">Reason</label>
+            <input id="claimReason" type="text" placeholder="Temporary shelter support" required />
+            <label for="claimPrivate">Private Details</label>
+            <input id="claimPrivate" type="text" placeholder="Only visible to admin" />
+            <label for="claimAmount">Amount (SGD)</label>
+            <input id="claimAmount" type="number" min="1" step="0.01" value="30" required />
+            <button type="submit" class="btn">Submit Claim</button>
+          </form>
+
+          <div class="status">
+            <p class="section-title">My Claims</p>
+            <ul id="community-claims"></ul>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="status">
+            <p class="section-title">Public Activity</p>
+            <ul id="community-activity"></ul>
+          </div>
+          <div class="status">
+            <p class="section-title">Public Aid Updates</p>
+            <ul id="community-aid"></ul>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="status">
+            <p class="section-title">Public News</p>
+            <ul id="community-news"></ul>
+          </div>
+          <div class="status">
+            <p class="section-title">Community Members</p>
+            <ul id="community-members-public"></ul>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disaster Relief Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-one"></div>
+    <div class="bg-shape bg-two"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <h1>Relief Oracle Admin</h1>
+        <p class="muted">Admin Control Panel</p>
+        <nav id="nav"></nav>
+      </aside>
+
+      <main class="content">
+        <section class="screen active" id="screen-dashboard">
+          <div class="screen-head">
+            <h2>Admin Dashboard</h2>
+            <p class="muted">Real-time fund and disaster overview</p>
+          </div>
+          <div class="grid kpi-grid">
+            <article class="card hero-balance">
+              <p class="label">Total Fund Balance</p>
+              <h3 id="fund-balance-value">Loading...</h3>
+              <p class="muted" id="fund-balance-meta">Fetching from wallet backend</p>
+            </article>
+            <article class="card">
+              <p class="label">Active Members</p>
+              <h3 id="active-members-value">Loading...</h3>
+            </article>
+            <article class="card">
+              <p class="label">Last Disaster Event</p>
+              <h3>Flood Alert: Moderate</h3>
+            </article>
+          </div>
+          <button class="btn btn-primary nav-link" data-target="screen-scanner">
+            Scan for Disaster
+          </button>
+        </section>
+
+        <section class="screen" id="screen-scanner">
+          <div class="screen-head">
+            <h2>AI Oracle Scanner</h2>
+            <p class="muted">Signal discovery and verification</p>
+          </div>
+          <div class="card input-card">
+            <label for="keyword">Keyword / Location</label>
+            <div class="inline">
+              <input id="keyword" value="flood in Kelantan" />
+              <button class="btn btn-primary" id="run-scan">Run</button>
+            </div>
+          </div>
+          <div class="grid two-col">
+            <article class="card">
+              <p class="label">Scan Steps</p>
+              <ul class="steps" id="scan-steps">
+                <li>Fetching sources</li>
+                <li>Analyzing patterns</li>
+                <li>Scoring confidence</li>
+              </ul>
+            </article>
+            <article class="card">
+              <p class="label">Confidence</p>
+              <div class="bar-wrap">
+                <div class="bar" id="confidence-bar" style="width: 82%"></div>
+              </div>
+              <p class="big" id="confidence-text">82%</p>
+              <div class="badge ok" id="verdict">VERIFIED</div>
+              <div class="badge warn" id="severity">Severity: Moderate</div>
+            </article>
+          </div>
+          <article class="card">
+            <p class="label">Headlines Analyzed</p>
+            <ul class="headlines">
+              <li>River levels cross warning mark after overnight rain</li>
+              <li>District shelters on standby as floodwater rises</li>
+              <li>Meteorological office extends heavy rain advisory</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="label">Oracle Result</p>
+            <p id="oracle-summary" class="muted">Run scan to fetch combined agent + model verdict.</p>
+            <div class="grid two-col">
+              <p><strong>News Agent:</strong> <span id="oracle-news-score">-</span></p>
+              <p><strong>ML Model:</strong> <span id="oracle-model-score">-</span></p>
+              <p><strong>Final Score:</strong> <span id="oracle-final-score">-</span></p>
+              <p><strong>Sources:</strong> <span id="oracle-sources-count">-</span></p>
+              <p><strong>Location:</strong> <span id="oracle-location">-</span></p>
+              <p><strong>Risk:</strong> <span id="oracle-risk">-</span></p>
+            </div>
+            <p><strong>Reason:</strong> <span id="oracle-reason">-</span></p>
+            <p><strong>Summary:</strong> <span id="oracle-summary-below">-</span></p>
+          </article>
+          <button class="btn btn-primary nav-link" data-target="screen-vote">
+            Send to Community Vote
+          </button>
+        </section>
+
+        <section class="screen" id="screen-vote">
+          <div class="screen-head">
+            <h2>Community Vote</h2>
+            <p class="muted">Human oversight before payout execution</p>
+          </div>
+          <div class="grid three-col">
+            <article class="card lock" id="oracle-gate">Oracle Gate: Pending</article>
+            <article class="card lock" id="community-gate">Community Gate: Waiting</article>
+            <article class="card lock" id="contract-gate">Contract Gate: Locked</article>
+          </div>
+          <article class="card">
+            <p class="label">Event Summary</p>
+            <p>Flood impact in Zone B. 42 households affected, road access disrupted.</p>
+          </article>
+          <article class="card">
+            <p class="label">YES / NO Progress (Threshold 60%)</p>
+            <div class="vote-track">
+              <div class="vote-yes" id="vote-yes" style="width: 0%"></div>
+              <div class="threshold">60%</div>
+            </div>
+            <p class="muted" id="vote-stats">YES 0% (0/10)</p>
+          </article>
+          <article class="card">
+            <p class="label">Members</p>
+            <div id="member-list"></div>
+          </article>
+          <button class="btn btn-primary nav-link" id="execute-btn" data-target="screen-payout" disabled>
+            Execute Payout
+          </button>
+        </section>
+
+        <section class="screen" id="screen-payout">
+          <div class="screen-head">
+            <h2>Payout Distribution</h2>
+            <p class="muted">Weighted and transparent allocations</p>
+          </div>
+          <article class="card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Member</th>
+                  <th>Household</th>
+                  <th>Severity</th>
+                  <th>Weighted Score</th>
+                  <th>Payout</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="payout-body"></tbody>
+            </table>
+          </article>
+          <article class="card">
+            <p class="label">Total Distributed</p>
+            <h3 id="total-distributed-value">SGD 0.00</h3>
+            <p class="pill">Funds sent via ILP</p>
+          </article>
+          <article class="card">
+            <p class="label">Payout Links</p>
+            <div id="payout-links-list" class="muted">No payout links generated yet.</div>
+          </article>
+          <button class="btn btn-primary nav-link" data-target="screen-audit">
+            View Audit Trail
+          </button>
+        </section>
+
+        <section class="screen" id="screen-audit">
+          <div class="screen-head">
+            <h2>Audit Trail</h2>
+            <p class="muted">Every step logged with hash-style IDs</p>
+          </div>
+          <article class="card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Timestamp</th>
+                  <th>Action</th>
+                  <th>Actor</th>
+                  <th>Hash ID</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="audit-body"></tbody>
+            </table>
+          </article>
+        </section>
+
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

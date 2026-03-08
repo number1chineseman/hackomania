@@ -1,0 +1,22 @@
+﻿[
+    {
+        "name":  "main-page",
+        "pid":  13152,
+        "url":  "http://localhost:4172"
+    },
+    {
+        "name":  "community-fund-api",
+        "pid":  24184,
+        "url":  "http://localhost:4175/health"
+    },
+    {
+        "name":  "communityshield-admin",
+        "pid":  24124,
+        "url":  "http://localhost:4173"
+    },
+    {
+        "name":  "user-portal",
+        "pid":  9656,
+        "url":  "http://localhost:4174"
+    }
+]
